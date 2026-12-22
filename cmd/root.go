@@ -3,6 +3,7 @@ package cmd
 
 import (
 	"ftcli/cmd/ai"
+	_base64 "ftcli/cmd/base64"
 	"ftcli/cmd/build"
 	"ftcli/cmd/env"
 	"ftcli/cmd/monitor"
@@ -37,6 +38,7 @@ func Init() {
 	rootCmd.AddCommand(open.NewOpenCommand())
 	rootCmd.AddCommand(monitor.NewMonitorCommand())
 	rootCmd.AddCommand(wmai.NewWmaiCommand())
+	rootCmd.AddCommand(_base64.NewBase64Command())
 
 	//3.执行根命令
 	if err := rootCmd.Execute(); err != nil {
